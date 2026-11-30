@@ -1,0 +1,6 @@
+{
+  "name": "MSOMAJI",
+  "description": "Educational resource platform for teachers and students to upload, search, preview, and download PDF books, schemes of work, lesson plans, notes, and past papers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "MSOMAJI Educational Library",
+  "short_name": "MSOMAJI",
+  "description": "Upload, search, preview, and download PDF books, schemes of work, lesson plans, study notes, and past papers.",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F9FC",
+  "theme_color": "#0D5BD9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
